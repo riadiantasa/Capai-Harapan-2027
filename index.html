@@ -48,7 +48,7 @@
         .pb-safe { padding-bottom: env(safe-area-inset-bottom, 12px); }
     </style>
 </head>
-<body class="text-slate-800 antialiased h-screen flex flex-col overflow-hidden bg-slate-50 relative">
+<body class="text-slate-800 antialiased h-[100dvh] flex flex-col overflow-hidden bg-slate-50 relative">
 
     <!-- Modal Peringatan -->
     <div id="custom-modal" class="hidden fixed inset-0 z-[100] flex items-center justify-center p-4 bg-slate-900/50 backdrop-blur-sm opacity-0 transition-opacity duration-300">
@@ -199,7 +199,7 @@
         </div>
 
         <!-- MAIN SCROLLABLE CONTENT -->
-        <main class="flex-1 overflow-y-auto px-4 sm:px-6 pt-5 pb-8 relative z-10">
+        <main class="flex-1 overflow-y-auto px-4 sm:px-6 pt-5 pb-24 relative z-10">
             <div class="max-w-2xl mx-auto w-full">
 
                 <!-- TAB 1: ALOKASI ANGGARAN (PRIBADI & KELUARGA) -->
@@ -576,7 +576,7 @@
         </main>
 
         <!-- BOTTOM NAVBAR -->
-        <nav class="bg-white border-t border-slate-200 pb-safe pt-2 px-1 shrink-0 z-40">
+        <nav class="fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 pb-safe pt-2 px-1 z-50 shadow-[0_-2px_10px_rgba(0,0,0,0.04)]">
             <div class="max-w-md mx-auto flex justify-between items-center text-[10px] font-bold text-slate-400">
                 <button onclick="navigasiKe('page-alokasi')" id="nav-alokasi" class="nav-btn flex flex-col items-center gap-1 p-2 w-[20%] text-keluarga-600">
                     <i class="ph-fill ph-sliders text-2xl"></i><span class="tracking-tight">Alokasi</span>
